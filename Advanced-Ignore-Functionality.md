@@ -75,3 +75,28 @@ From https://github.com/OSSIndex/ossindex-gradle-plugin/issues/8:
 >    failOnPluginErrors = false // don't break the build if a gradle plugin introduces vulnerabilities
 > }
 >```
+
+...
+
+> There already is a attribute named ignore which takes a list of artifacts (as stated in the docs):
+> 
+> ignore = [ 'org.dependency:thelibrary', 'net.awesomelibs:anotherlib:1.0.0' ]
+> We shouldn't break it and also shouldn't introduce confusion by having attributes and methods with the same name but having different meanings (taking artifact, configuration, ...)
+
+...
+
+> It are not always cve issues
+> would it make sense to take the ossindex id instead of cve?
+> and have something like:
+>
+> ignore = [ 'org.dependency:thelibrary', '8402731131' ]
+
+
+From https://github.com/OSSIndex/ossindex-gradle-plugin/issues/3:
+
+> since I know that this plugin is only used to build a docker image I might not be concerned with the security issue, so I'd do something like this:
+>
+> audit {
+>     failOnPluginErrors = false
+> }
+> or maybe "ignorePluginErrors" (but I like the idea of still printing the warnings but not failing the build)
