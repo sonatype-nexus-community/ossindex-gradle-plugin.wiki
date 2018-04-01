@@ -16,21 +16,25 @@ Exploring the ideas mentioned in the various related issues, it seems we have th
 Note that there are four main concepts with various permutations:
 
 * Build Scope/Configuration
-* Artifact/Package
+* Artifact/Package, where the artifact may be the introducing package, or the vulnerable package itself
 * Vulnerability
 * Version
 
-1. Ignore package
-2. Ignore specific vulnerability
-3. Ignore vulnerability:version
-4. Ignore package:vulnerability
-5. Ignore package:vulnerability:version
-6. Ignore config
-7. Ignore config:package
-8. Ignore config:vulnerability
-9. Ignore config:vulnerability:version
-10. Ignore config:package:vulnerability
-11. Ignore config:package:vulnerability:version
+1. Ignore all vulnerabilities transitively included by a specific artifact
+2. Ignore all vulnerabilities transitively included by a specific artifact version
+3. Ignore specific vulnerability
+4. Ignore specific vulnerability transitively included by a specific artifact
+5. Ignore specific vulnerability transitively included by a specific artifact version
+6. All of the above, but within the context of a specific scope/configuration (compile, testCompile, classpath, etc.)
+7. Ignore all vulnerabilities in a specific build scope/configuration
+
+Gradle Configuration
+====================
+The configuration for Gradle would have the following appearance:
+
+```
+T.B.D.
+```
 
 Appendix A: Notes/Suggestions From Related Issues
 =================================================
