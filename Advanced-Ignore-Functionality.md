@@ -15,10 +15,10 @@ Exploring the ideas mentioned in the various related issues, it seems we have th
 
 Note that there are four main concepts with various permutations:
 
-* Build Scope/Configuration
+* Build Scope/Configuration (compile, testCompile, classpath, etc.)
 * Artifact/Package, where the artifact may be the introducing package, or the vulnerable package itself
-* Vulnerability
-* Version
+* Vulnerability (or in theory any package in between.) We don't need to specify both the introducing and vulnerable package when doing an ignore, because vulnerabilities are generally against a single package. This means you only really need to specify the introducing package as that is the one that provides the context in which we will be ignoring the vulnerability.
+* Version which would be the version number of the "introducing" package for which we will ignore the vulnerability.
 
 1. Ignore all vulnerabilities transitively included by a specific artifact
 2. Ignore all vulnerabilities transitively included by a specific artifact version
