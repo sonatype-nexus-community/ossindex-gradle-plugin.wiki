@@ -15,7 +15,7 @@ Exploring the ideas mentioned in the various related issues, it seems we have th
 
 Note that there are four main concepts with various permutations:
 
-* Scope
+* Build Scope/Configuration
 * Artifact/Package
 * Vulnerability
 * Version
@@ -25,11 +25,12 @@ Note that there are four main concepts with various permutations:
 3. Ignore vulnerability:version
 4. Ignore package:vulnerability
 5. Ignore package:vulnerability:version
-6. Ignore scope:package
-7. Ignore scope:vulnerability
-8. Ignore scope:vulnerability:version
-9. Ignore scope:package:vulnerability
-10. Ignore scope:package:vulnerability:version
+6. Ignore config
+7. Ignore config:package
+8. Ignore config:vulnerability
+9. Ignore config:vulnerability:version
+10. Ignore config:package:vulnerability
+11. Ignore config:package:vulnerability:version
 
 Appendix A: Notes/Suggestions From Related Issues
 =================================================
