@@ -11,14 +11,28 @@ https://github.com/OSSIndex/ossindex-gradle-plugin/issues/10
 
 Use Cases
 =========
+Exploring the ideas mentioned in the various related issues, it seems we have the following use cases. See "Appendix A" for supporting quotes from the issues.
+
+Note that there are four main concepts with various permutations:
+
+* Scope
+* Artifact/Package
+* Vulnerability
+* Version
+
 1. Ignore package
 2. Ignore specific vulnerability
 3. Ignore vulnerability:version
 4. Ignore package:vulnerability
 5. Ignore package:vulnerability:version
+6. Ignore scope:package
+7. Ignore scope:vulnerability
+8. Ignore scope:vulnerability:version
+9. Ignore scope:package:vulnerability
+10. Ignore scope:package:vulnerability:version
 
-Notes/Suggestions From Related Issues
-=====================================
+Appendix A: Notes/Suggestions From Related Issues
+=================================================
 From https://github.com/OSSIndex/ossindex-gradle-plugin/issues/10:
 
 > You report on two types of package:
