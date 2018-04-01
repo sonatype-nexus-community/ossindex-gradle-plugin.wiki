@@ -40,3 +40,38 @@ From https://github.com/OSSIndex/ossindex-gradle-plugin/issues/10:
 >     ['etc', 'etc', 'etc']
 > ]
 > ```
+
+From https://github.com/OSSIndex/ossindex-gradle-plugin/issues/8:
+
+> The idea of this feature request is to merge and discuss the two feature requests which provide a way to ignore specific dependencies, artifacts, gradle configurations and CVEs (#3 #7).
+>
+> I think all these requests should be done at once to share a common way to define ignored stuff.
+>
+> My proposal would be to have as less methods as possible with different overloads (going from general => more specific):
+>
+> ignore (configuration, artifact, CVE)
+>```
+> audit {
+>
+>     // ignore a specific CVE in a specific artifact in a specific configuration
+>     ignore 'compile' 'vulnerable-library' 'CVE1234'
+>
+>     // ignore all CVEs in a specific artifact in a specific configuration
+>     ignore 'compile' 'vulnerable-library'
+>     ignore 'testCompile' 'vulnerable-test-library'
+>     ignore 'classpath' 'vulnerable-plugin'
+>
+>     // ignore all CVEs in a specific configuration
+>     ignoreConfiguration 'classpath'
+>
+>     // ignore a specific CVE everywhere
+>     ignoreCVE 'CVE1234'
+>
+>    // ignore a library/plugin in any configuration
+>    ignoreArtifact 'vulnerable-artifact'
+>
+>    // only print warnings
+>    failOnError = false // already implemented
+>    failOnPluginErrors = false // don't break the build if a gradle plugin introduces vulnerabilities
+> }
+>```
